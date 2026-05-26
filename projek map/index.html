@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peta Interaktif Semarang</title>
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.Default.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-control-geocoder/dist/Control.Geocoder.css" />
+
+    <style>
+        /* Desain Modern untuk halaman */
+        body, html {
+            margin: 0; padding: 0; height: 100%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f9;
+        }
+
+        #header {
+            background-color: #1e293b; color: white; padding: 15px 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3); z-index: 1000;
+            position: relative; display: flex; align-items: center;
+        }
+        
+        #header h1 {
+            margin: 0; font-size: 22px; font-weight: 600; letter-spacing: 0.5px;
+        }
+
+        #map {
+            height: calc(100% - 56px); width: 100%;
+        }
+
+        .leaflet-popup-content-wrapper { border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.15); }
+        .leaflet-popup-content { font-size: 14px; line-height: 1.5; }
+
+        /* Tampilan Menu Filter Animasi Turun */
+        .leaflet-control-layers {
+            border: none !important; border-radius: 8px !important; box-shadow: 0 4px 10px rgba(0,0,0,0.2) !important;
+            background-color: rgba(255, 255, 255, 0.95) !important; backdrop-filter: blur(5px);
+            max-height: 44px; overflow: hidden; 
+            transition: max-height 0.4s ease-in-out, padding 0.4s ease, border-radius 0.3s ease !important;
+        }
+        .leaflet-control-layers-expanded {
+            border-radius: 12px !important; box-shadow: 0 8px 20px rgba(0,0,0,0.15) !important;
+            padding: 15px !important; max-height: 400px;
+        }
+        .leaflet-control-layers-expanded .leaflet-control-layers-toggle {
+            display: block !important; width: 100%; height: 25px;
+            background-position: center top; opacity: 0.3; margin-bottom: 5px; transition: opacity 0.2s;
+        }
+        .leaflet-control-layers-expanded .leaflet-control-layers-toggle:hover { opacity: 0.8; }
+        .leaflet-control-layers-list {
+            opacity: 0; transform: translateY(-10px); transition: opacity 0.4s ease 0.1s, transform 0.4s ease 0.1s;
+        }
+        .leaflet-control-layers-expanded .leaflet-control-layers-list { opacity: 1; transform: translateY(0); display: block; }
+        .leaflet-control-layers-separator { height: 1px !important; background-color: #cbd5e1 !important; margin: 12px 0 !important; }
+        .leaflet-control-layers label {
+            display: flex; align-items: center; padding: 8px 10px; margin-bottom: 4px; border-radius: 8px; cursor: pointer; transition: all 0.2s ease;
+        }
+        .leaflet-control-layers label:hover { background-color: #f1f5f9; transform: translateX(4px); }
+        .leaflet-control-layers input[type="checkbox"], .leaflet-control-layers input[type="radio"] {
+            margin-right: 12px; width: 18px; height: 18px; cursor: pointer; accent-color: #1e293b;
+        }
+        .leaflet-control-layers span { font-size: 15px; font-weight: 500; color: #334155; display: flex; align-items: center; }
+
+        /* =========================================
+           TAMBAHAN CSS BARU: Merapikan Panel Routing & Tombol 
+           ========================================= */
+        
+        /* Merapikan Kotak Panel Arahan Belokan (Lebih kecil & bisa di-scroll) */
+        .leaflet-routing-container {
+            background-color: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(5px);
+            border-radius: 12px !important;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2) !important;
+            max-height: 350px;
+            overflow-y: auto;
+            padding: 10px 5px !important;
+            margin-top: 15px !important;
+            margin-right: 15px !important;
+            transition: all 0.3s ease;
+        }
+
+        /* Desain Tombol Floating "Tutup Rute" */
+        #btn-hapus-rute {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 1000;
+            background-color: #ef4444; /* Merah */
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 15px;
+            box-shadow: 0 4px 15px rgba(239, 68, 68, 0.5);
+            cursor: pointer;
+            display: none; /* Sembunyikan dari awal, muncul jika rute aktif */
+            transition: 0.3s;
+        }
+        #btn-hapus-rute:hover {
+            background-color: #dc2626;
+            transform: translateX(-50%) scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <div id="header">
+        <h1>📍 Peta Interaktif Kota Semarang</h1>
+    </div>
+
+    <div id="map"></div> 
+
+    <button id="btn-hapus-rute" onclick="hapusRute()">❌ Tutup Rute Navigasi</button>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet.markercluster/dist/leaflet.markercluster.js"></script>
+    <script src="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.js"></script>
+    <script src="https://unpkg.com/leaflet-control-geocoder/dist/Control.Geocoder.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,479 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-04-24T04:51:11Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/155565070",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Dr Sutomo No 16",
+        "addr:housenumber": "16",
+        "addr:postcode": "50244",
+        "addr:street": "Jl. Dr. Sutomo",
+        "amenity": "hospital",
+        "contact:phone": "+62 24 8413476",
+        "emergency": "yes",
+        "health_amenity:type": "emergency_department;intensive_care_unit;laboratory;mri;x_ray",
+        "healthcare": "hospital",
+        "healthcare:speciality": "emergency;endocrinology;gastroenterology;general;gynaecology;haematology;hepatology;nuclear;oncology;radiology;radiotherapy;rheumatology;surgical_oncology;thoracic_surgery",
+        "insurance:health": "public",
+        "name": "Rumah Sakit Umum Pusat Dr. Kariadi",
+        "opening_hours": "24/7",
+        "operator:type": "government",
+        "source": "HOT_InAWARESurvey_2018",
+        "url": "https://www.rskariadi.co.id",
+        "website": "https://rs-kariadi.go.id/",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4088241,
+          -6.9934226
+        ]
+      },
+      "id": "way/155565070"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/285326813",
+        "access:roof": "yes",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Pandanaran No. 24",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "building": "hospital",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "6",
+        "building:material": "brick",
+        "building:roof": "concrete",
+        "building:structure": "confined_masonry",
+        "capacity:persons": ">500",
+        "name": "Rumah Sakit Hermina Pandanaran",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4127984,
+          -6.9855164
+        ]
+      },
+      "id": "way/285326813"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/339310742",
+        "addr:city": "Kota Semarang",
+        "addr:full": "Gayamsari, Jalan Brigjend Katamso No.8, Karangturi, Kecamatan Semarang Timur, Kota Semarang, Jawa Tengah 50125",
+        "amenity": "hospital",
+        "building": "hospital",
+        "name": "Rumah sakit Ibu Anak Bunda",
+        "operator:type": "private",
+        "website": "https://www.bundasemarang.co.id/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.43323,
+          -6.994472
+        ]
+      },
+      "id": "way/339310742"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/339610690",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "Siloam Hospitals Semarang",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4340107,
+          -6.9990425
+        ]
+      },
+      "id": "way/339610690"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/342703219",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan KH Ahmad Dalam No 39",
+        "amenity": "hospital",
+        "name": "Balai Kesehatan Masyarakat Wilayah Semarang",
+        "operator:type": "government",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4277627,
+          -6.9877769
+        ]
+      },
+      "id": "way/342703219"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/342725905",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "Sahana Medika KH Ahmad Dahlan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.425763,
+          -6.9887072
+        ]
+      },
+      "id": "way/342725905"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/413780075",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4076529,
+          -6.9926171
+        ]
+      },
+      "id": "way/413780075"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/558679092",
+        "access:roof": "no",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Gunung Sawo",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "building": "hospital",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "2",
+        "building:material": "concrete",
+        "building:roof": "tile",
+        "building:structure": "confined_masonry",
+        "capacity:persons": "250-500",
+        "ground_floor:height": "0.3",
+        "healthcare": "hospital",
+        "name": "RSIA Gunung Sawo",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4067996,
+          -6.9961276
+        ]
+      },
+      "id": "way/558679092"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/562415481",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Dr Sutomo No 17",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Bhakti Wira Tamtama",
+        "operator:type": "government",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4076583,
+          -6.9867739
+        ]
+      },
+      "id": "way/562415481"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/562415487",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Kalisari Baru no 2",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Ibu Anak Anugerah",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4050596,
+          -6.9923684
+        ]
+      },
+      "id": "way/562415487"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/563309776",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Letjen S. Parman",
+        "addr:housenumber": "5",
+        "addr:postcode": "50237",
+        "addr:street": "Jalan S. Parman No. 5",
+        "amenity": "hospital",
+        "contact:phone": "024-8411800",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Umum William Booth",
+        "operator": "government",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "url": "https://rsuwilliambooth.com/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4050148,
+          -6.9971776
+        ]
+      },
+      "id": "way/563309776"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/563523487",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Majapahit Nomor 140",
+        "amenity": "hospital",
+        "name": "Rumah Sakit Bhayangkara",
+        "operator:type": "government",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4465942,
+          -7.0002629
+        ]
+      },
+      "id": "way/563523487"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/564178325",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Bugangan Raya",
+        "amenity": "hospital",
+        "capacity:persons": "100-250",
+        "healthcare": "hospital",
+        "name": "RS Ibu dan Anak Kusuma Pradja",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4356446,
+          -6.9760969
+        ]
+      },
+      "id": "way/564178325"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/564915182",
+        "access:roof": "yes",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Dr. Cipto no. 50 Semarang",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "capacity:persons": ">500",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Panti Wilasa",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "website": "https://pantiwilasa.com/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4349501,
+          -6.9729905
+        ]
+      },
+      "id": "way/564915182"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/564994060",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Kawi",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "RS St.Elisabeth Semarang",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "wikidata": "Q137554793",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4196452,
+          -7.0076019
+        ]
+      },
+      "id": "way/564994060"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/565664900",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Wonodri Baru Raya No.22, Wonodri, Kec. Semarang Sel., Kota Semarang, Jawa Tengah 50242",
+        "amenity": "hospital",
+        "name": "Rumah Sakit Roemani Muhammadiyah",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4282624,
+          -7.0010466
+        ]
+      },
+      "id": "way/565664900"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/567236108",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Citarum No.98, Mlatiharjo, Kec. Semarang Tim., Kota Semarang, Jawa Tengah",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Panti Wilasa Citarum",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "website": "http://www.pantiwilasa-citarum.co.id/WEB-PWC/OPT-03/SU_HOME/index.php",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4397933,
+          -6.9699409
+        ]
+      },
+      "id": "way/567236108"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/568028662",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Jeruk VII",
+        "amenity": "hospital",
+        "name": "Rumah Bersalin Bhakti Ibu",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4399213,
+          -7.0047613
+        ]
+      },
+      "id": "way/568028662"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/601462656",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "site ssa4",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.412335,
+          -6.9965628
+        ]
+      },
+      "id": "way/601462656"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1455763488",
+        "access:roof": "yes",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan KH.Ahmad Dahlan No.1",
+        "addr:province": "Jawa Tengah",
+        "addr:street": "Jalan KH. Ahmad Dahlan",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "capacity:persons": ">500",
+        "healthcare": "hospital",
+        "name": "SMC Rumah Sakit Telogorejo",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4266236,
+          -6.9874669
+        ]
+      },
+      "id": "way/1455763488"
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-04-24T04:40:02Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1443731463",
+        "amenity": "fuel",
+        "brand": "Pertamina",
+        "brand:wikidata": "Q1641044",
+        "name": "Pertamina"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.4479004,
+              -7.0019343
+            ],
+            [
+              110.4477526,
+              -7.0021626
+            ],
+            [
+              110.4478408,
+              -7.0022265
+            ],
+            [
+              110.4479994,
+              -7.0019911
+            ],
+            [
+              110.4479004,
+              -7.0019343
+            ]
+          ]
+        ]
+      },
+      "id": "way/1443731463"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1884241147",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Imam Bonjol No. 122-124",
+        "amenity": "fuel",
+        "name": "SPBU 44.501.12",
+        "operator": "PT Pertamina",
+        "source": "HOT_InAWARESurvey_2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4137551,
+          -6.9746686
+        ]
+      },
+      "id": "node/1884241147"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3038555799",
+        "addr:city": "Semarang",
+        "amenity": "fuel",
+        "name": "SPBU 43.502.01",
+        "operator": "PT Pertamina",
+        "source": "HOT_InAWARESurvey_2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4441802,
+          -7.0029984
+        ]
+      },
+      "id": "node/3038555799"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5411426642",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Letjen S. Parman",
+        "amenity": "fuel",
+        "brand": "Pertamina",
+        "brand:wikidata": "Q1641044",
+        "name": "SPBU 44.502.01",
+        "operator": "PT Pertamina",
+        "source": "HOT_InAWARESurvey_2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4093897,
+          -7.004337
+        ]
+      },
+      "id": "node/5411426642"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5423794979",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Pamularsih",
+        "amenity": "fuel",
+        "name": "SPBU 44 50119",
+        "operator": "PT Pertamina",
+        "source": "HOT_InAWARESurvey_2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3941695,
+          -6.9886511
+        ]
+      },
+      "id": "node/5423794979"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5423969702",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Kaligarang No. 16",
+        "amenity": "fuel",
+        "name": "SPBU 41.502.14",
+        "operator": "PT Pertamina",
+        "source": "HOT_InAWARESurvey_2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4049493,
+          -6.9962958
+        ]
+      },
+      "id": "node/5423969702"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5428067864",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Jendral Sudirman",
+        "amenity": "fuel",
+        "name": "SPBU 44 501 40",
+        "operator": "PT Pertamina",
+        "source": "HOT_InAWARESurvey_2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3996158,
+          -6.9804805
+        ]
+      },
+      "id": "node/5428067864"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5428721687",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Gajah Raya",
+        "amenity": "fuel",
+        "name": "SPBU 44.501.31",
+        "operator": "PT Pertamina",
+        "source": "HOT_InAWARESurvey_2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4468052,
+          -6.9943431
+        ]
+      },
+      "id": "node/5428721687"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5428721702",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Majapahit No.150",
+        "amenity": "fuel",
+        "name": "SPBU 44.501.04",
+        "operator": "PT Pertamina",
+        "source": "HOT_InAWARESurvey_2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4478151,
+          -7.0021141
+        ]
+      },
+      "id": "node/5428721702"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5436543332",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Dr. Cipto",
+        "amenity": "fuel",
+        "name": "SPBU 44.501.21",
+        "operator": "PT Pertamina",
+        "source": "HOT_InAWARESurvey_2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4352221,
+          -6.9846111
+        ]
+      },
+      "id": "node/5436543332"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5441924625",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Dr. Cipto no 29",
+        "amenity": "fuel",
+        "name": "SPBU 45.501.37",
+        "operator": "PT Pertamina",
+        "source": "HOT_InAWARESurvey_2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.434172,
+          -6.9739691
+        ]
+      },
+      "id": "node/5441924625"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5442652671",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Sriwijaya",
+        "amenity": "fuel",
+        "name": "SPBU 44.50207",
+        "operator": "PT Pertamina",
+        "source": "HOT_InAWARESurvey_2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4210198,
+          -6.9983244
+        ]
+      },
+      "id": "node/5442652671"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5444700484",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Soekarno Hatta",
+        "amenity": "fuel",
+        "name": "SPBU 44.501.18",
+        "operator": "PT Pertamina",
+        "source": "HOT_InAWARESurvey_2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4483408,
+          -6.976732
+        ]
+      },
+      "id": "node/5444700484"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5456071711",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Ahmad Yani",
+        "amenity": "fuel",
+        "name": "SPBU 41.502.01",
+        "operator": "PT Pertamina",
+        "source": "HOT_InAWARESurvey_2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4268013,
+          -6.9924196
+        ]
+      },
+      "id": "node/5456071711"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5463986233",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Yos Sudarso",
+        "amenity": "fuel",
+        "name": "SPBU 44 501 07",
+        "operator": "PT Pertamina",
+        "source": "HOT_InAWARESurvey_2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3910837,
+          -6.9698511
+        ]
+      },
+      "id": "node/5463986233"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5466022777",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Cendrawasih No 1",
+        "amenity": "fuel",
+        "name": "SPBU 44.501.10",
+        "operator": "PT Pertamina",
+        "source": "HOT_InAWARESurvey_2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4306176,
+          -6.9688806
+        ]
+      },
+      "id": "node/5466022777"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5466228105",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Kelud Raya",
+        "amenity": "fuel",
+        "name": "SPBU 44.501.22",
+        "operator": "PT Pertamina",
+        "source": "HOT_InAWARESurvey_2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.396375,
+          -7.0071969
+        ]
+      },
+      "id": "node/5466228105"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5492648262",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Pemuda No. 67",
+        "amenity": "fuel",
+        "name": "SPBU 44-501-41",
+        "operator": "PT Pertamina",
+        "source": "HOT_InAWARESurvey_2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4185736,
+          -6.9749908
+        ]
+      },
+      "id": "node/5492648262"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5547423782",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Indraprasta No. 25",
+        "amenity": "fuel",
+        "name": "SPBU 4450124",
+        "operator": "PT Pertamina",
+        "source": "HOT_InAWARESurvey_2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4096378,
+          -6.9784359
+        ]
+      },
+      "id": "node/5547423782"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5566012724",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Simongan",
+        "amenity": "fuel",
+        "name": "SPBU 44 501 30",
+        "operator": "PT Pertamina",
+        "source": "HOT_InAWARESurvey_2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3967123,
+          -7.000176
+        ]
+      },
+      "id": "node/5566012724"
+    }
+  ]
+}

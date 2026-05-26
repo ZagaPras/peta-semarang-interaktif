@@ -1,0 +1,779 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-04-26T15:52:00Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/8048011",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Lontar No 1 Semarang",
+        "amenity": "university",
+        "name": "Universitas PGRI Semarang",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4355728,
+          -6.9886614
+        ]
+      },
+      "id": "relation/8048011"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/12753877",
+        "addr:city": "Semarang",
+        "amenity": "university",
+        "name": "Universitas Dian Nuswantoro",
+        "operator:type": "private",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4088331,
+          -6.9815755
+        ]
+      },
+      "id": "relation/12753877"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/13201412",
+        "amenity": "university",
+        "name": "Universitas AKI",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4213128,
+          -6.9701435
+        ]
+      },
+      "id": "relation/13201412"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/226663121",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Soekarno Hatta",
+        "amenity": "university",
+        "name": "Universitas Semarang",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4523475,
+          -6.9817112
+        ]
+      },
+      "id": "way/226663121"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/231559433",
+        "access:roof": "no",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Wonodri Sendang Raya No 2A",
+        "amenity": "university",
+        "backup_generator": "yes",
+        "building": "university",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "6",
+        "building:material": "concrete",
+        "building:roof": "tile",
+        "building:structure": "confined_masonry",
+        "capacity:persons": ">500",
+        "name": "Fakultas Kedokteran Universitas Muhammadiyah Semarang",
+        "note": "Kampus 3 Unimus",
+        "operator:type": "private",
+        "short_name": "FK Unimus",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4276885,
+          -7.0012311
+        ]
+      },
+      "id": "way/231559433"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/231560227",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Imam Bardjo, Pleburan",
+        "amenity": "university",
+        "name": "Universitas Diponegoro",
+        "note": "Kampus Pleburan",
+        "operator:type": "government",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4258128,
+          -6.9954938
+        ]
+      },
+      "id": "way/231560227"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/232129417",
+        "access:roof": "yes",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Tri Lomba Juang No 1",
+        "amenity": "university",
+        "backup_generator": "yes",
+        "building": "university",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "8",
+        "building:material": "concrete",
+        "building:roof": "concrete",
+        "building:structure": "confined_masonry",
+        "capacity:persons": ">500",
+        "name": "Universitas Stikubank",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4168404,
+          -6.9884912
+        ]
+      },
+      "id": "way/232129417"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/339579119",
+        "access:roof": "no",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Imam Bonjol No. 186A",
+        "amenity": "university",
+        "backup_generator": "no",
+        "building": "university",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "1",
+        "building:material": "brick",
+        "building:roof": "tile",
+        "building:structure": "confined_masonry",
+        "capacity:persons": "<50",
+        "name": "Yayasan Sandjojo - Universitas Katolik Soegijapranata",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4116764,
+          -6.9793947
+        ]
+      },
+      "id": "way/339579119"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/339579499",
+        "access:roof": "no",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Imam Bonjol",
+        "amenity": "university",
+        "backup_generator": "yes",
+        "building": "university",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "1",
+        "building:material": "brick",
+        "building:roof": "asbestos",
+        "building:structure": "confined_masonry",
+        "capacity:persons": "50-100",
+        "name": "Fakultas Ekonomi dan Bisnis Universitas 17 Agustus 1945",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4111268,
+          -6.9786977
+        ]
+      },
+      "id": "way/339579499"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/342591481",
+        "access:roof": "yes",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Sriwijaya",
+        "amenity": "university",
+        "backup_generator": "yes",
+        "building": "university",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "4",
+        "building:material": "brick",
+        "building:roof": "concrete",
+        "building:structure": "confined_masonry",
+        "capacity:persons": ">500",
+        "name": "Kampus 2 Universitas PGRI Semarang",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4258094,
+          -7.0037028
+        ]
+      },
+      "id": "way/342591481"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/510331907",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Kelud Raya",
+        "amenity": "university",
+        "name": "Pasca Sarjana UNNES",
+        "operator:type": "government",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4029087,
+          -7.0031317
+        ]
+      },
+      "id": "way/510331907"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/558680248",
+        "access:roof": "no",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Dr Sutomo No 16 (RSUP Kariadi)",
+        "amenity": "university",
+        "backup_generator": "yes",
+        "building": "university",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "5",
+        "building:material": "concrete",
+        "building:roof": "tile",
+        "building:structure": "confined_masonry",
+        "capacity:persons": ">500",
+        "name": "Fakultas Kedokteran UNDIP",
+        "operator:type": "government",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4104298,
+          -6.9931341
+        ]
+      },
+      "id": "way/558680248"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/560937999",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Kasipah 12",
+        "amenity": "university",
+        "building": "university",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "3",
+        "building:material": "brick",
+        "building:roof": "tile",
+        "building:structure": "confined_masonry",
+        "capacity:persons": "250-500",
+        "name": "Universitas Muhammadiyah Semarang Kampus 4",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4264558,
+          -7.0203779
+        ]
+      },
+      "id": "way/560937999"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/563282747",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Gajah Raya",
+        "amenity": "university",
+        "name": "Universitas PGRI Semarang",
+        "operator:type": "government",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4491698,
+          -6.9833893
+        ]
+      },
+      "id": "way/563282747"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/565022964",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Tambora",
+        "amenity": "university",
+        "name": "Mandiri University",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4177103,
+          -7.0034556
+        ]
+      },
+      "id": "way/565022964"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/567311048",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Pawiyatan Luhur III",
+        "amenity": "university",
+        "name": "Kampus 3 - Universitas PGRI Semarang",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4007302,
+          -7.0190038
+        ]
+      },
+      "id": "way/567311048"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/568128278",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Kendeng V",
+        "amenity": "university",
+        "name": "UNISBANK",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3969929,
+          -7.0166878
+        ]
+      },
+      "id": "way/568128278"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/568128290",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Lamongan Tengah",
+        "amenity": "university",
+        "name": "Kampus PPG - Universitas Negeri Semarang",
+        "operator:type": "government",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3989767,
+          -7.0139318
+        ]
+      },
+      "id": "way/568128290"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/569809070",
+        "access:roof": "no",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Pemuda No. 70",
+        "amenity": "university",
+        "backup_generator": "yes",
+        "building": "university",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "3",
+        "building:material": "brick",
+        "building:roof": "tile",
+        "building:structure": "confined_masonry",
+        "capacity:persons": "100-250",
+        "name": "Universitas 17 Agustus Fakultas Hukum",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4196479,
+          -6.9749689
+        ]
+      },
+      "id": "way/569809070"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/569822306",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Menoreh Tengah X No.22",
+        "addr:housenumber": "22",
+        "addr:postcode": "50232",
+        "addr:street": "Jalan Menoreh Tengah X",
+        "amenity": "university",
+        "name": "Universitas Wahid Hasyim",
+        "operator": "government",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3885445,
+          -7.0119018
+        ]
+      },
+      "id": "way/569822306"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/576146820",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Kaligawe Raya",
+        "addr:postcode": "50112",
+        "addr:street": "Jalan Kaligawe Raya",
+        "amenity": "university",
+        "name": "Universitas Islam Sultan Agung",
+        "operator": "Yayasan Badan Wakaf Sultan Agung (YBWSA)",
+        "operator:type": "university",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4584972,
+          -6.9541848
+        ]
+      },
+      "id": "way/576146820"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/581838617",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Gedong Songo Raya",
+        "addr:housenumber": "No 12",
+        "addr:postcode": "50147",
+        "addr:street": "Jalan Gedong Songo Raya",
+        "amenity": "university",
+        "image": "https://www.facebook.com/stietotalwinsmg",
+        "internet_access": "yes",
+        "internet_access:fee": "no",
+        "name": "STIE TOTALWIN - Kampus 1",
+        "operator:type": "public",
+        "source": "HOT_InAWARESurvey_2018;gps;local knowledge",
+        "website": "www.stietotalwin.ac.id",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3879012,
+          -7.0008571
+        ]
+      },
+      "id": "way/581838617"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/583152103",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Gedong Songo VI",
+        "addr:postcode": "50147",
+        "addr:street": "Jalan Gedong Songo II",
+        "amenity": "university",
+        "internet_access": "yes",
+        "internet_access:fee": "no",
+        "name": "STIE TOTALWIN - Kampus 2",
+        "operator:type": "public",
+        "school:type_idn": "Perguruan Tinggi",
+        "source": "survey;local knowledge;gps",
+        "website": "www.stietotalwin.ac.id",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3873587,
+          -7.0004885
+        ]
+      },
+      "id": "way/583152103"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/587381946",
+        "access:roof": "no",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Kedungmundu Raya",
+        "amenity": "university",
+        "building": "university",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "3",
+        "building:material": "brick",
+        "building:roof": "tin",
+        "building:structure": "confined_masonry",
+        "capacity:persons": "100-250",
+        "name": "Universitas Muhammadiyah Semarang",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4660311,
+          -7.0256999
+        ]
+      },
+      "id": "way/587381946"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/590710748",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Kedungmundu Raya No. 18",
+        "amenity": "university",
+        "name": "Universitas Muhammadiyah Semarang",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.461202,
+          -7.0216962
+        ]
+      },
+      "id": "way/590710748"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/930623934",
+        "amenity": "university",
+        "name": "Universitas 17 Agustus 1945",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4209116,
+          -6.984483
+        ]
+      },
+      "id": "way/930623934"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1128211960",
+        "amenity": "university",
+        "name": "Binus University Semarang",
+        "website": "https://binus.ac.id/semarang",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3799622,
+          -6.9492734
+        ]
+      },
+      "id": "way/1128211960"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1415445591",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Pawiyatan Luhur IV",
+        "amenity": "university",
+        "name": "IKIP Veteran Semarang",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3986072,
+          -7.0203152
+        ]
+      },
+      "id": "way/1415445591"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1415445595",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Pawiyatan Luhur IV No.1",
+        "amenity": "university",
+        "name": "Universitas Katolik Soegijapranata",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4041735,
+          -7.0248055
+        ]
+      },
+      "id": "way/1415445595"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1415445596",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Pawiyatan Luhur",
+        "amenity": "university",
+        "name": "Universitas 17 Agustus 1945 Semarang",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.400472,
+          -7.0221441
+        ]
+      },
+      "id": "way/1415445596"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1418943515",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Wolter Monginsidi",
+        "amenity": "university",
+        "name": "Politeknik Kesehatan Semarang",
+        "operator:type": "government",
+        "source": "HOT_InAWARESurvey_2018",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4716033,
+          -7.0030551
+        ]
+      },
+      "id": "way/1418943515"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5531799101",
+        "addr:city": "Semarang",
+        "addr:full": "Jalan Seroja 14A",
+        "amenity": "university",
+        "name": "Universitas Islam Sultan Agung Fakultas Ekonomi",
+        "operator:type": "private",
+        "source": "HOT_InAWARESurvey_2018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4268509,
+          -6.9908262
+        ]
+      },
+      "id": "node/5531799101"
+    }
+  ]
+}

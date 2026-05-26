@@ -1,0 +1,55 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Paragon City Mall Semarang"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.414081, -6.982547]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "DP Mall Semarang"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.410143, -6.982956]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mal Ciputra Semarang"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.422736, -6.985671]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tentrem Mall Semarang"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.416805, -6.986329]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Park Semarang"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [110.387532, -6.980644]
+      }
+    }
+  ]
+}
